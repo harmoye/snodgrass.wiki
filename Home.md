@@ -1,4 +1,6 @@
 Welcome to the snodgrass wiki!
+
+
 Extraterrestrial...
 Clear your thoughts,open your mind
 for things of the most extraordinary kind.
