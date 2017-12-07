@@ -16,7 +16,7 @@ moving so quickly, burning so bright.
 
 Silently,ghostly, a space ship appears,
 hovers above you, tasting your fear.
-Then gripped by a power you cannot resist, 
+Then gripped by a force you cannot resist, 
 ascending you enter the bowels of the ship...
 
 More to follow
