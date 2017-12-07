@@ -5,7 +5,7 @@ Extraterrestrial...
 Clear your thoughts,open your mind
 for things of the most extraordinary kind.
 Imagine yourself alone in the night,
-Dark country road,stars shining bright.
+dark country road,stars shining bright.
 
 You whistle a tune, to keep up your pluck
 when into the heavens your eyes chance to look.
